@@ -4,6 +4,8 @@ import solidPlugin from 'vite-plugin-solid';
 import { defineConfig } from 'vitest/config';
 
 const config: UserConfig = defineConfig({
+  // Relative base so the game works when deployed under a GitHub Pages subpath.
+  base: './',
   build: {
     target: 'esnext',
   },

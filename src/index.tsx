@@ -2,6 +2,7 @@
 import { render } from 'solid-js/web';
 import 'virtual:uno.css';
 import App from './App';
+import './styles.css';
 
 const root = document.querySelector('#root');
 

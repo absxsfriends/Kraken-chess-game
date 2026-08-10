@@ -1,0 +1,33 @@
+@keyframes capture-fade {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.4) rotate(20deg);
+  }
+}
+
+.capture-ghost {
+  animation: capture-fade 0.45s ease-in forwards;
+}
+
+/* Thin dark scrollbar that blends with the modal background. */
+.dark-scroll {
+  scrollbar-color: #57534e33 transparent;
+  scrollbar-width: thin;
+}
+
+.dark-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dark-scroll::-webkit-scrollbar-thumb {
+  background: #57534e66;
+  border-radius: 3px;
+}
+
+.dark-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
